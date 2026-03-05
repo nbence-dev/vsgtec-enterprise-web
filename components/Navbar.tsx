@@ -12,7 +12,7 @@ const Navbar = () => {
     <header className="fixed top-0 left-0 right-0 z-50 mt-5 px-4">
       <nav
         className="
-          relative mx-auto max-w-5xl rounded-[10px] px-6 py-3
+          relative mx-auto max-w-6xl rounded-[10px] px-6 py-3
           flex items-center justify-between
           bg-white/5 backdrop-blur-xl
           border border-white/10
@@ -69,6 +69,20 @@ const Navbar = () => {
               "
             >
               Partners
+            </Link>
+          </li>
+        </ul>
+        <ul className="hidden md:flex items-center gap-8">
+          <li>
+            <Link
+              href="/pilots"
+              className="
+                text-(--color-primary) font-medium cursor-pointer
+                transition-colors duration-200
+                hover:text-(--color-secondary)
+              "
+            >
+              View Pilot Menu
             </Link>
           </li>
           <li>
@@ -159,6 +173,19 @@ const Navbar = () => {
               "
             >
               Partners
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/pilots"
+              onClick={() => setIsOpen(false)}
+              className="
+                block py-2 text-(--color-secondary) font-medium
+                transition-colors duration-200
+                hover:text-(--color-primary) active:opacity-70
+              "
+            >
+              View Pilot Menu
             </Link>
           </li>
           <li>

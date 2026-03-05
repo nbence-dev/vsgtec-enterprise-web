@@ -76,6 +76,10 @@ const Hero = () => {
               View Pilot Menu
             </Link>
           </div>
+          <p className="text-sm sm:text-md text-(--color-trust-text)">
+            .NET + React + Azure delivery • RBAC + audit trail • Fixed scope
+            pilots • Change control
+          </p>
         </div>
 
         {/* Right column — Mockup (desktop only) */}
