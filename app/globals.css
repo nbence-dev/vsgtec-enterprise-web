@@ -1,6 +1,12 @@
 @import "tailwindcss";
 
 :root {
+  /* Brand Colors */
+  --color-primary: #22d3ee;
+  --color-secondary: #ffffff;
+  --color-heading-2: #9ca3af;
+  --color-paragraph: #6b7280;
+
   /* Backgrounds & Deep Layers */
   --bg-deep-navy: #0c0e1d;
   --bg-dark-purple: #211f36;
