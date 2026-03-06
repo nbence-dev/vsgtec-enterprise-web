@@ -3,7 +3,7 @@ import MockupScreen from "@/components/MockupScreen";
 
 const Hero = () => {
   return (
-    <section className="min-h-screen flex items-center px-6 pt-28 pb-16">
+    <section className="min-h-screen flex items-center px-6 pt-28 pb-2">
       <div className="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         {/* Left column — Text + Buttons */}
         <div className="flex flex-col gap-6 text-center lg:text-left items-center lg:items-start">

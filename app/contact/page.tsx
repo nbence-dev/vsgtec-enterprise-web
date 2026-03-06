@@ -122,32 +122,54 @@ export default function ContactPage() {
                     <label className="text-sm font-medium text-(--color-heading-2)">
                       Lane
                     </label>
-                    <select
-                      name="lane"
-                      value={formData.lane}
-                      onChange={handleChange}
-                      className="
-                        w-full rounded-lg px-4 py-3
-                        bg-white/5 border border-white/10
-                        text-white text-sm
-                        outline-none transition-colors duration-200
-                        focus:border-(--color-primary) focus:ring-1 focus:ring-(--color-primary)/40
-                        appearance-none cursor-pointer
-                      "
-                    >
-                      <option value="" className="bg-(--bg-card-surface)">
-                        Select a lane
-                      </option>
-                      {laneOptions.map((opt) => (
+                    <div className="relative">
+                      <select
+                        name="lane"
+                        value={formData.lane}
+                        onChange={handleChange}
+                        className={`
+                          w-full rounded-lg px-4 py-3 pr-10
+                          bg-white/5 border border-white/10
+                          text-sm
+                          outline-none transition-colors duration-200
+                          focus:border-(--color-primary) focus:ring-1 focus:ring-(--color-primary)/40
+                          appearance-none cursor-pointer
+                          ${formData.lane ? "text-white" : "text-white/20"}
+                        `}
+                      >
                         <option
-                          key={opt}
-                          value={opt}
-                          className="bg-(--bg-card-surface)"
+                          value=""
+                          disabled
+                          className="bg-(--bg-card-surface) text-white/40"
                         >
-                          {opt}
+                          Select a Lane
                         </option>
-                      ))}
-                    </select>
+                        {laneOptions.map((opt) => (
+                          <option
+                            key={opt}
+                            value={opt}
+                            className="bg-(--bg-card-surface) text-white"
+                          >
+                            {opt}
+                          </option>
+                        ))}
+                      </select>
+                      {/* Chevron-down icon */}
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 text-(--color-heading-2)"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M19 9l-7 7-7-7"
+                        />
+                      </svg>
+                    </div>
                   </div>
                 </div>
 
