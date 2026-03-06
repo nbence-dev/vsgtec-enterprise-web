@@ -13,10 +13,7 @@ const navLinks = [
 
 const Footer = () => {
   return (
-    <footer className="px-6 pt-0 pb-8">
-      {/* ── Top Divider ── */}
-      <div className="max-w-6xl mx-auto border-t border-white/10" />
-
+    <footer className="w-full px-6 pt-10 pb-8 border-t border-white/10 bg-[#111a2e]">
       {/* ── Main Grid ── */}
       <div className="max-w-6xl mx-auto pt-14 pb-10 grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-10">
         {/* Column 1 — Company */}
